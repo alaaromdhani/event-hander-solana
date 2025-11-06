@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: UNLICENSED
+pragma solidity ^0.8.13;
+
+import {Script} from "forge-std/Script.sol";
+import {SimpleGoldMarketplace} from "../src/Counter.sol";
+
+contract CounterScript is Script {
+    SimpleGoldMarketplace public simpleGoldMarketPlace;
+
+    function setUp() public {}
+
+    function run() public {
+        vm.startBroadcast();
+
+        simpleGoldMarketPlace = new SimpleGoldMarketplace();
+
+        vm.stopBroadcast();
+    }
+}
